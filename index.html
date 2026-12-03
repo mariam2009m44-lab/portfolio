@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mariam Fouad | Full-Stack Developer</title>
+<meta name="description" content="Portfolio of Mariam Fouad: full-stack developer, AI and machine learning. Open to freelance work.">
+<style>
+:root{--bg:#05070f;--card:#0d1228;--ink:#eef2ff;--mut:#8f9cc4;--a:#6c8cff;--b:#b46cff;--c:#2de2c5}
+*{box-sizing:border-box;margin:0;padding:0}
+html{overflow-x:hidden}html.lenis{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!important}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:hidden}
+@media(hover:hover) and (pointer:fine){body.cur,body.cur a{cursor:none}}
+canvas#bg{position:fixed;inset:0;z-index:-1}
+.grain{position:fixed;inset:0;z-index:60;pointer-events:none;opacity:.05;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E");animation:gr .8s steps(4) infinite}
+@keyframes gr{25%{background-position:-40px 30px}50%{background-position:30px -50px}75%{background-position:-30px -20px}}
+#pre{position:fixed;inset:0;background:#05070f;z-index:100;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px}
+#pre .n{font-size:clamp(70px,16vw,200px);font-weight:800;line-height:1;background:linear-gradient(110deg,var(--a),var(--b),var(--c));-webkit-background-clip:text;background-clip:text;color:transparent;font-variant-numeric:tabular-nums}
+#pre .l{width:min(300px,60vw);height:2px;background:#1a2040;overflow:hidden}#pre .l i{display:block;height:100%;width:0;background:var(--c)}
+#pre small{color:var(--mut);letter-spacing:4px;text-transform:uppercase;font-size:12px}
+.cd{position:fixed;left:0;top:0;pointer-events:none;z-index:90;border-radius:50%;transform:translate(-50%,-50%)}
+#cd1{width:8px;height:8px;background:var(--c)}
+#cd2{width:42px;height:42px;border:1px solid rgba(255,255,255,.5);display:flex;align-items:center;justify-content:center;font-size:11px;letter-spacing:1px;color:#fff;transition:width .3s,height .3s,background .3s,border-color .3s;mix-blend-mode:normal}
+#cd2.big{width:96px;height:96px;background:rgba(108,140,255,.85);border-color:transparent}
+#cd2.mid{width:64px;height:64px;border-color:var(--c)}
+.bar{position:fixed;top:0;left:0;height:3px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,var(--a),var(--b),var(--c));z-index:80}
+nav{position:fixed;top:0;width:100%;display:flex;justify-content:space-between;align-items:center;padding:20px 6vw;z-index:70;mix-blend-mode:difference}
+nav b{letter-spacing:2px}nav a{color:#fff;text-decoration:none;margin-left:26px;font-size:13px;letter-spacing:2px;text-transform:uppercase;display:inline-block}
+section{padding:130px 6vw;max-width:1280px;margin:auto;position:relative}
+.hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;max-width:none;padding-top:120px}
+.tag{color:var(--c);font-size:13px;letter-spacing:5px;text-transform:uppercase;overflow:hidden}
+h1{font-size:clamp(52px,11vw,170px);line-height:.95;margin:20px 0;font-weight:800;letter-spacing:-.03em}
+h1 .ln{display:block;overflow:hidden;padding-bottom:.08em}
+h1 .ch{display:inline-block;transform:translateY(110%)}
+h1 .o{-webkit-text-stroke:2px rgba(238,242,255,.85);color:transparent}
+h1 .gg{background:linear-gradient(110deg,var(--a),var(--b),var(--c),var(--a));background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sh 6s linear infinite}
+@keyframes sh{to{background-position:300% 0}}
+.role{font-size:clamp(18px,2.4vw,28px);color:var(--mut);min-height:1.6em}.role span{border-right:2px solid var(--c);padding-right:4px;animation:bl .8s steps(1) infinite}@keyframes bl{50%{border-color:transparent}}
+.btns{margin-top:40px;display:flex;gap:16px;flex-wrap:wrap}
+.btn{display:inline-block;padding:15px 30px;border-radius:999px;text-decoration:none;color:#fff;font-weight:600;background:linear-gradient(120deg,var(--a),var(--b));box-shadow:0 10px 40px rgba(108,140,255,.35)}
+.btn.o{background:transparent;border:1px solid rgba(255,255,255,.35);box-shadow:none}
+.stats{display:flex;gap:56px;margin-top:70px;flex-wrap:wrap}.stats b{display:block;font-size:48px;line-height:1}.stats div{color:var(--mut);font-size:13px;letter-spacing:1px;text-transform:uppercase}
+.scroll{position:absolute;right:6vw;bottom:40px;writing-mode:vertical-rl;font-size:11px;letter-spacing:4px;color:var(--mut);text-transform:uppercase}
+.scroll:after{content:"";display:inline-block;width:1px;height:60px;background:var(--c);margin-top:12px;animation:ln 2s ease-in-out infinite;transform-origin:top}
+@keyframes ln{0%{transform:scaleY(0)}60%{transform:scaleY(1)}100%{transform:scaleY(1);opacity:0}}
+.big{font-size:clamp(30px,5.5vw,76px);font-weight:800;letter-spacing:-.02em;line-height:1.05;margin-bottom:14px}
+.big .gg{background:linear-gradient(110deg,var(--a),var(--b),var(--c));-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{color:var(--mut);max-width:640px;margin-bottom:40px}
+.wd{display:inline-block;overflow:hidden;vertical-align:bottom;padding-bottom:.1em}.wd>i{display:inline-block;font-style:normal;transform:translateY(110%)}.wd>i.gg{background:linear-gradient(110deg,var(--a),var(--b),var(--c));-webkit-background-clip:text;background-clip:text;color:transparent}
+.strip{overflow:hidden;white-space:nowrap;padding:30px 0;border-block:1px solid rgba(130,150,255,.12)}
+.strip div{display:inline-flex;gap:60px;font-size:clamp(50px,9vw,130px);font-weight:800;letter-spacing:-.02em;-webkit-text-stroke:1.5px rgba(238,242,255,.35);color:transparent;will-change:transform}
+.strip b{-webkit-text-stroke:0;color:var(--c);font-weight:400}
+#work{max-width:none;padding:0}
+.wk-head{padding:130px 6vw 20px;max-width:1280px;margin:auto}
+.pin{height:100vh;overflow:hidden;display:flex;align-items:center}
+.track{display:flex;gap:40px;padding:0 6vw;will-change:transform}
+.card{flex:0 0 min(620px,80vw);background:var(--card);border:1px solid rgba(130,150,255,.16);border-radius:24px;overflow:hidden;text-decoration:none;color:inherit;display:block;position:relative}
+.card .media{position:relative;aspect-ratio:16/9;background:#03050c;overflow:hidden}
+.card video{width:100%;height:100%;object-fit:cover;display:block;transform:scale(1.04);transition:transform 1.2s}.card:hover video{transform:scale(1)}
+.card .num{position:absolute;left:18px;bottom:14px;font-size:13px;letter-spacing:3px;color:#fff;background:rgba(0,0,0,.5);padding:3px 12px;border-radius:99px}
+.card .media.code{display:flex;align-items:center;padding:30px;font:14px/1.9 ui-monospace,Menlo,Consolas,monospace;color:var(--c);background:linear-gradient(135deg,#0a0f2e,#150f30)}
+.card .body{padding:24px 28px 30px}.card h3{font-size:28px;margin-bottom:8px}.card p{color:var(--mut);font-size:15px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}.chips i{font-style:normal;font-size:12px;padding:5px 12px;border-radius:99px;background:rgba(108,140,255,.12);color:#c5d0ff}
+.go{color:var(--c);font-weight:600;font-size:14px}
+.prog{position:absolute;left:6vw;right:6vw;bottom:36px;height:2px;background:#161c3a}.prog i{display:block;height:100%;width:100%;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,var(--a),var(--c))}
+@property --ang{syntax:'<angle>';initial-value:0deg;inherits:false}@keyframes spin{to{--ang:360deg}}
+.cw{position:relative;overflow-x:clip}
+.orb{position:absolute;border-radius:50%;filter:blur(80px);opacity:.3;z-index:-1;animation:fl 9s ease-in-out infinite alternate}
+.orb.a{width:360px;height:360px;background:var(--a);left:0;top:40px}.orb.b{width:320px;height:320px;background:var(--b);right:0;top:300px;animation-delay:-4s}
+@keyframes fl{to{transform:translate(60px,-50px) scale(1.2)}}@keyframes pl{50%{box-shadow:0 0 0 12px rgba(45,226,197,.05),0 0 34px var(--c)}}
+.feat{align-items:start;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(360px,100%),1fr));gap:34px;margin-bottom:34px;perspective:1200px}
+.cc{position:relative;border-radius:22px;padding:3px;background:conic-gradient(from var(--ang),var(--a),var(--b),var(--c),var(--a));animation:spin 5s linear infinite;cursor:zoom-in;transform-style:preserve-3d}
+.cc .in2{background:var(--card);border-radius:19px;overflow:hidden;position:relative}
+.cc img{width:100%;display:block}
+.cc .in2:after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 35%,rgba(255,255,255,.26) 50%,transparent 65%);transform:translateX(-120%);animation:sw 4.5s ease-in-out infinite;pointer-events:none}
+@keyframes sw{60%,100%{transform:translateX(120%)}}
+.cc .cap{padding:16px 22px 20px}.cc .cap b{display:block}.cc .cap span{color:var(--mut);font-size:14px}
+.cc.pend{cursor:default}.cc.pend .in2{min-height:190px;display:flex;flex-direction:column;justify-content:center;padding:26px;background:linear-gradient(145deg,#111838,#0a0e28)}
+.cc.pend .in2:before{content:"";width:14px;height:14px;border-radius:50%;background:var(--c);box-shadow:0 0 0 6px rgba(45,226,197,.15),0 0 24px var(--c);margin-bottom:16px;animation:pl 2s ease-in-out infinite}
+.cc.pend .cap{padding:0}
+.sm{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:22px}
+.skills{display:flex;flex-wrap:wrap;gap:12px}.skills i{font-style:normal;padding:12px 22px;border-radius:14px;background:var(--card);border:1px solid rgba(130,150,255,.16);display:inline-block}
+.contact{text-align:center;padding-bottom:160px}
+.mail{display:inline-block;font-size:clamp(20px,4.6vw,64px);font-weight:800;letter-spacing:-.02em;color:transparent;-webkit-text-stroke:1.5px #fff;text-decoration:none;background:linear-gradient(90deg,var(--c),var(--a)) no-repeat 0 100%/0 100%;-webkit-background-clip:text;background-clip:text;transition:background-size .6s}
+.mail:hover{background-size:100% 100%}
+footer{text-align:center;color:var(--mut);padding:40px;font-size:13px}
+#lb{position:fixed;inset:0;background:rgba(3,5,15,.94);display:none;align-items:center;justify-content:center;z-index:95;padding:4vw}
+#lb.on{display:flex}#lb img{max-width:100%;max-height:100%;border-radius:12px;animation:zi .35s}@keyframes zi{from{transform:scale(.85);opacity:0}}
+@media(max-width:800px){.orb{width:180px!important;height:180px!important}.pin{height:auto;display:block}.track{flex-direction:column;padding:0 6vw}.card{flex:none;width:100%}.prog{display:none}nav a{display:none}.scroll{display:none}#work{padding-bottom:60px}}
+@media(prefers-reduced-motion:reduce){.grain,.orb{animation:none}h1 .ch,.wd>i{transform:none!important}}
+.ibmh{margin:50px 0 24px}.ibmh h3{font-size:clamp(22px,3vw,34px)}.ibmh p{color:var(--mut);max-width:640px}
+.ibm{overflow:hidden;margin:0 -6vw 50px;padding:20px 0;mask:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.ibmt{display:flex;gap:28px;width:max-content;animation:ib 110s linear infinite}.ibm:hover .ibmt{animation-play-state:paused}
+@keyframes ib{to{transform:translateX(-50%)}}
+.ic{flex:0 0 min(420px,78vw);background:#fff;border-radius:14px;overflow:hidden;cursor:zoom-in;transition:transform .35s,box-shadow .35s;box-shadow:0 10px 40px rgba(0,0,0,.4)}
+.ic:hover{transform:translateY(-12px) scale(1.04) rotate(-.6deg);box-shadow:0 30px 70px rgba(108,140,255,.35)}
+.ic img{width:100%;display:block}.ic figcaption{background:var(--card);padding:12px 16px}.ic b{display:block;font-size:14px}.ic span{color:var(--mut);font-size:12px}
+
+.sm{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:0 40px}
+.sm>div{padding:18px 0;border-top:1px solid rgba(255,255,255,.12)}.sm b{display:block;font-size:16px}.sm span{color:var(--mut);font-size:14px}
+.stk{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,5vw,70px);align-items:center;margin:30px 0 20px}
+.stage{position:relative;margin-right:4%;aspect-ratio:1100/850;cursor:zoom-in}
+.sc{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:14px;background:#fff;box-shadow:0 20px 60px rgba(0,0,0,.45);transition:transform .7s cubic-bezier(.2,.8,.2,1),opacity .6s;transform-origin:50% 100%}
+.side .cnt b{font-size:clamp(48px,6vw,84px);line-height:1;background:linear-gradient(90deg,var(--a),var(--c));-webkit-background-clip:text;background-clip:text;color:transparent}.side .cnt span{color:var(--mut);margin-left:8px}
+.side h4{font-size:clamp(20px,2.2vw,28px);margin:14px 0 6px;min-height:2.6em}.side p{color:var(--mut);margin:0 0 20px}
+.vb{display:inline-block;padding:12px 22px;border:1px solid var(--c);border-radius:99px;color:var(--c);text-decoration:none;transition:.3s}.vb:hover{background:var(--c);color:#06101c}
+.nv{margin-top:26px;display:flex;gap:12px}.nv button{width:52px;height:52px;border-radius:50%;border:1px solid rgba(255,255,255,.25);background:transparent;color:#fff;font-size:20px;cursor:pointer;transition:.3s}.nv button:hover{background:#fff;color:#000}
+.dots{display:flex;gap:6px;margin-top:22px;flex-wrap:wrap}.dots i{width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,.2);transition:.3s}.dots i.on{background:var(--c);width:22px;border-radius:9px}
+@media(max-width:800px){.stk{grid-template-columns:1fr}}
+.cl{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:26px}.cl a{padding:12px 24px;border:1px solid rgba(255,255,255,.25);border-radius:99px;color:#fff;text-decoration:none;transition:.3s}.cl a:hover{background:#fff;color:#000}.role.hl{font-size:clamp(28px,4.5vw,56px);font-weight:700;background:linear-gradient(90deg,var(--a),var(--c));-webkit-background-clip:text;background-clip:text;color:transparent;margin-top:8px}.role.sub2{opacity:.85;margin-top:6px;min-height:1.5em}
+.fsg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr));gap:22px;margin-top:40px}
+.fs{padding:28px 24px;border-radius:20px;background:linear-gradient(160deg,rgba(255,255,255,.06),rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.1);transition:transform .4s,border-color .4s,box-shadow .4s}
+.fs:hover{transform:translateY(-8px);border-color:var(--c);box-shadow:0 20px 50px rgba(45,226,197,.12)}
+.fs i{font-style:normal;color:var(--c);font-size:13px;letter-spacing:.2em}.fs h3{font-size:24px;margin:10px 0}.fs p{color:var(--mut);margin:0 0 14px}.fs em{font-style:normal;font-size:13px;opacity:.7;display:block;border-top:1px solid rgba(255,255,255,.1);padding-top:12px}
+</style></head><body>
+<div id="pre"><small>Mariam Fouad &middot; Portfolio</small><div class="n" id="pn">0</div><div class="l"><i id="pl"></i></div></div>
+<canvas id="bg"></canvas><div class="grain"></div><div class="bar" id="bar"></div>
+<div class="cd" id="cd1"></div><div class="cd" id="cd2"></div>
+<nav><b>MF</b><div><a class="mag" href="#work">Work</a><a class="mag" href="#fullstack">Full-Stack</a><a class="mag" href="#certs">Certificates</a><a class="mag" href="#skills">Skills</a><a class="mag" href="#contact">Contact</a></div></nav>
+
+<section class="hero" id="top">
+<div class="tag">Full-Stack &middot; AI &middot; Portfolio 2026</div>
+<h1 aria-label="Mariam Fouad"><span class="ln" data-split>Mariam</span><span class="ln o gg" data-split>Fouad</span></h1>
+<div class="role hl">Full-Stack Developer</div><div class="role sub2"><span id="t"></span></div>
+<div class="btns"><a class="btn mag" href="#work">See my work</a><a class="btn o mag" href="mailto:mariam2009m44@gmail.com">Hire me</a><a class="btn o mag" href="https://github.com/mariam2009m44-lab" target="_blank" rel="noopener">GitHub</a></div>
+<div class="stats"><div><b data-n="13">0</b>IBM certificates</div><div><b data-n="4">0</b>international competitions</div><div><b data-n="30">0</b>public repositories</div></div>
+<div class="scroll">Scroll</div>
+</section>
+
+<div class="strip"><div id="s1"><span>Full-Stack</span><b>&#9670;</b><span>AI &amp; Machine Learning</span><b>&#9670;</b><span>Software Engineering</span><b>&#9670;</b><span>Full-Stack</span><b>&#9670;</b><span>AI &amp; Machine Learning</span><b>&#9670;</b><span>Software Engineering</span><b>&#9670;</b></div></div>
+
+<section id="work"><div class="wk-head"><h2 class="big" data-words>Selected <span class="gg">work</span></h2><p class="sub" id="wsub">Scroll sideways through the projects. Hover a project to play a preview of the live site. Click to open it.</p></div>
+<div class="pin" id="pin"><div class="track" id="track">
+<a class="card" href="https://codequest-mu-six.vercel.app" target="_blank" rel="noopener" data-cur="OPEN"><div class="media"><video muted loop playsinline preload="auto" poster="codequest-poster.jpg" src="codequest.mp4"></video><span class="num">01</span></div><div class="body"><h3>CodeQuest</h3><p>An Arabic-language programming academy for kids and students. Python, JavaScript, C++ and Java tracks with lessons, quizzes, exams, verified certificates, an AI tutor named Cody, games and a trainer-student academy space.</p><div class="chips"><i>JavaScript</i><i>Firebase</i><i>Cloudflare Workers</i><i>AI tutor</i><i>Vercel</i></div><span class="go">Open live site &rarr;</span></div></a>
+<a class="card" href="https://mission-control-wine-three.vercel.app" target="_blank" rel="noopener" data-cur="PLAY"><div class="media"><video muted loop playsinline preload="auto" poster="mission-control-poster.jpg" src="mission-control.mp4"></video><span class="num">02</span></div><div class="body"><h3>Mission Control</h3><p>A space mission design game built for NASA Space Apps Challenge. Pick a mission (Moon, Mars or Earth), build a spacecraft from 10+ components, choose a real rocket, and track budget, mass and power.</p><div class="chips"><i>React 19</i><i>Vite</i><i>Tailwind</i><i>Framer Motion</i><i>NASA Open APIs</i></div><span class="go">Play it &rarr;</span></div></a>
+<a class="card" href="https://mariam2009m44-lab.github.io/-Beyond-Relics/" target="_blank" rel="noopener" data-cur="OPEN"><div class="media"><video muted loop playsinline preload="auto" poster="beyond-relics-poster.jpg" src="beyond-relics.mp4"></video><span class="num">03</span></div><div class="body"><h3>Beyond Relics</h3><p>An evidence-led storytelling archive about NASA's abandoned equipment on the Moon and Mars, with a searchable artifact archive, a NASA data lab, a timeline and original comic chapters.</p><div class="chips"><i>JavaScript</i><i>NASA image library</i><i>NASA PDS data</i><i>GitHub Pages</i></div><span class="go">Explore the archive &rarr;</span></div></a>
+<a class="card" href="https://github.com/mariam2009m44-lab/dealer-evaluation-final" target="_blank" rel="noopener" data-cur="CODE"><div class="media code"><pre>django-server/   login, reviews, admin
+dealer-api/      Express REST API
+frontend/        React + Vite
+db               SQLite (Django auth)</pre><span class="num">04</span></div><div class="body"><h3>Dealer Evaluation &amp; Reviews</h3><p>Full-stack IBM course project for dealership listings and customer reviews, with registration, login and review submission.</p><div class="chips"><i>Django</i><i>Express</i><i>React</i><i>Vite</i><i>SQLite</i></div><span class="go">View code on GitHub &rarr;</span></div></a>
+<a class="card" href="https://mariam2009m44-lab.github.io/dealer_evaluation_backend/" target="_blank" rel="noopener" data-cur="OPEN"><div class="media"><video muted loop playsinline preload="auto" poster="pricescope-poster.jpg" src="pricescope.mp4"></video><span class="num">05</span></div><div class="body"><h3>PriceScope</h3><p>An Arabic price-comparison site for products in Egypt. It compares the same product across Amazon.eg, Noon and Jumia, highlights the cheapest, and has search, filters, favourites and side-by-side compare. Prices are dated guide prices, not live. Its backend is based on an IBM course starter.</p><div class="chips"><i>JavaScript</i><i>Python (Flask)</i><i>Node / Express</i><i>GitHub Pages</i></div><span class="go">Open live site &rarr;</span></div></a>
+</div><div class="prog"><i id="pg"></i></div></div></section>
+
+<section id="fullstack"><h2 class="big" data-words>Full-Stack <span class="gg">end to end</span></h2><p class="sub">From the interface to the database to the deploy. Each area comes from real projects and certificates on this page.</p>
+<div class="fsg">
+<div class="fs"><i>01</i><h3>Front-end</h3><p>React, Vite, Tailwind, Framer Motion, JavaScript, HTML and CSS.</p><em>Mission Control, Dealer Evaluation, CodeQuest, Beyond Relics</em></div>
+<div class="fs"><i>02</i><h3>Back-end</h3><p>Node.js with Express, Django, and Python with Flask. REST APIs, login and reviews.</p><em>Dealer Evaluation, PriceScope, CodeQuest</em></div>
+<div class="fs"><i>03</i><h3>Database</h3><p>SQL with SQLite through Django, and Firebase.</p><em>Dealer Evaluation, CodeQuest</em></div>
+<div class="fs"><i>04</i><h3>Deployment</h3><p>Vercel, GitHub Pages, Cloudflare Workers, Git and GitHub. Docker, Kubernetes and OpenShift studied in an IBM course.</p><em>CodeQuest, Mission Control, Beyond Relics, PriceScope</em></div>
+</div></section>
+<section id="certs" class="cw"><div class="orb a"></div><div class="orb b"></div>
+<h2 class="big" data-words>Learning &amp; <span class="gg">competitions</span></h2><p class="sub">Certificates earned in 2026. Click a certificate to enlarge it.</p>
+<div class="ibmh"><h3>IBM Full Stack Software Developer</h3><p>13 course certificates from IBM on Coursera, from Intro to Software Engineering to the Capstone.</p></div>
+<div class="stk"><div class="stage" data-cur="ZOOM"><img class="sc" data-i="0" src="ibm-01.jpg" alt="IBM certificate: Introduction to Software Engineering" loading="lazy"><img class="sc" data-i="1" src="ibm-02.jpg" alt="IBM certificate: Getting Started with Git and GitHub" loading="lazy"><img class="sc" data-i="2" src="ibm-03.jpg" alt="IBM certificate: Introduction to Cloud Computing" loading="lazy"><img class="sc" data-i="3" src="ibm-04.jpg" alt="IBM certificate: Introduction to HTML, CSS, &amp; JavaScript" loading="lazy"><img class="sc" data-i="4" src="ibm-05.jpg" alt="IBM certificate: Developing Front-End Apps with React" loading="lazy"><img class="sc" data-i="5" src="ibm-06.jpg" alt="IBM certificate: Developing Back-End Apps with Node.js and Express" loading="lazy"><img class="sc" data-i="6" src="ibm-07.jpg" alt="IBM certificate: Django Application Development with SQL and Databases" loading="lazy"><img class="sc" data-i="7" src="ibm-08.jpg" alt="IBM certificate: Introduction to Containers w/ Docker, Kubernetes &amp; OpenShift" loading="lazy"><img class="sc" data-i="8" src="ibm-09.jpg" alt="IBM certificate: Application Development using Microservices and Serverless" loading="lazy"><img class="sc" data-i="9" src="ibm-10.jpg" alt="IBM certificate: Full Stack Software Developer Assessment" loading="lazy"><img class="sc" data-i="10" src="ibm-11.jpg" alt="IBM certificate: Software Developer Career Guide and Interview Preparation" loading="lazy"><img class="sc" data-i="11" src="ibm-12.jpg" alt="IBM certificate: Generative AI: Elevate your Software Development Career" loading="lazy"><img class="sc" data-i="12" src="ibm-13.jpg" alt="IBM certificate: Full Stack Application Development Capstone Project" loading="lazy"></div>
+<div class="side"><div class="cnt"><b id="sn">01</b><span>/ 13</span></div><h4 id="st"></h4><p id="sd"></p><a id="sv" class="vb" target="_blank" rel="noopener">Verify on Coursera</a>
+<div class="nv"><button id="sp" aria-label="Previous certificate">&larr;</button><button id="sx" aria-label="Next certificate">&rarr;</button></div><div class="dots" id="sdots"></div></div></div>
+<div class="ibmh" style="margin-top:70px"><h3>Competitions &amp; more</h3></div>
+<div class="feat">
+<div class="cc tilt" data-zoom="cert-hackcs.jpg" data-cur="ZOOM"><div class="in2"><img src="cert-hackcs.jpg" alt="theHack&CS 2026 Summer Bootcamp certificate of completion"><div class="cap"><b>theHack&amp;CS 2026 Summer Bootcamp</b><span>Certificate of completion, competitive programming track. STEM Egypt Hack Club.</span></div></div></div>
+<div class="cc tilt" data-zoom="cert-eocs.jpg" data-cur="ZOOM"><div class="in2"><img src="cert-eocs.jpg" alt="EOCS certificate of recognition, training attendee"><div class="cap"><b>Egyptian Olympiad in Computational Science</b><span>Certificate of recognition, Training Attendee.</span></div></div></div>
+<div class="cc tilt" data-zoom="cert-nasa.jpg" data-cur="ZOOM"><div class="in2"><img src="cert-nasa.jpg" alt="NASA Space Apps Challenge 2026 Galactic Team Member certificate"><div class="cap"><b>NASA Space Apps Challenge 2026</b><span>Galactic Team Member certificate.</span></div></div></div>
+<div class="cc tilt" data-zoom="cert-ml.jpg" data-cur="ZOOM"><div class="in2"><img src="cert-ml.jpg" alt="Machine Learning Specialization certificate, Stanford Online and DeepLearning.AI"><div class="cap"><b>Machine Learning Specialization</b><span>Stanford Online and DeepLearning.AI. All 3 courses completed. <a href="https://coursera.org/verify/specialization/TW9MBTDILZFY" target="_blank" rel="noopener" onclick="event.stopPropagation()" style="color:var(--c)">Verify on Coursera</a></span></div></div></div>
+</div>
+<div class="ibmh" style="margin-top:70px"><h3>More achievements</h3></div>
+<div class="sm"><div><b>NASA Space Apps 2026: Galactic Problem Solver</b><span>Second certificate for the same event.</span></div><div><b>IEEE SSCS Arduino Contest 2026</b><span>Participant</span></div><div><b>International Computer Science Competition 2026</b><span>Qualification Round</span></div><div><b>One Million Prompters</b><span>Dubai Future Foundation</span></div></div></section>
+
+<section id="skills"><h2 class="big" data-words>Tech <span class="gg">stack</span></h2><p class="sub">Used in the projects above.</p>
+<div class="skills"><i class="mag">Python</i><i class="mag">JavaScript</i><i class="mag">React</i><i class="mag">Node / Express</i><i class="mag">Django</i><i class="mag">Firebase</i><i class="mag">Cloudflare Workers</i><i class="mag">Tailwind</i><i class="mag">Machine Learning</i><i class="mag">Git &amp; GitHub</i></div></section>
+
+<section id="contact" class="contact"><h2 class="big" data-words>Let's work <span class="gg">together</span></h2><p class="sub" style="margin:0 auto 40px">Open to freelance projects.</p><a class="mail mag" data-cur="MAIL" href="mailto:mariam2009m44@gmail.com">mariam2009m44@gmail.com</a><div class="cl"><a class="mag" data-cur="CALL" href="tel:+201507938088">+20 150 793 8088</a><a class="mag" data-cur="CHAT" target="_blank" rel="noopener" href="https://wa.me/201507938088">WhatsApp</a></div></section>
+<footer>&copy; 2026 Mariam Fouad</footer>
+<div id="lb"><img alt=""></div>
+<script src="gsap.min.js"></script><script src="ScrollTrigger.min.js"></script><script src="lenis.min.js"></script>
+<script>
+const RM=matchMedia('(prefers-reduced-motion:reduce)').matches,$=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+let G=window.gsap&&window.ScrollTrigger&&window.Lenis;
+// split text
+$$('[data-split]').forEach(e=>{const t=e.textContent;e.textContent='';[...t].forEach(c=>{const s=document.createElement('span');s.className='ch';s.textContent=c;e.appendChild(s)})});
+$$('[data-words]').forEach(e=>{const out=[];e.childNodes.forEach(n=>{const g=n.nodeType==1;(n.textContent.split(/(\s+)/)).forEach(w=>{if(!w.trim()){out.push(document.createTextNode(w));return}const o=document.createElement('span');o.className='wd';const i=document.createElement('i');i.textContent=w;o.appendChild(i);if(g)i.className='gg';out.push(o)})});e.textContent='';out.forEach(n=>e.appendChild(n))});
+// typing + counters
+const L=["Front-end with React","Back-end with Node, Express and Django","Databases: SQL, SQLite, Firebase","AI & Machine Learning"];let i=0,j=0,d=0;const t=$('#t');
+(function ty(){const w=L[i];t.textContent=w.slice(0,j);if(!d&&j++==w.length){d=1;return setTimeout(ty,1400)}if(d&&j--==0){d=0;i=(i+1)%L.length}setTimeout(ty,d?35:70)})();
+function counters(){$$('[data-n]').forEach(e=>{const n=+e.dataset.n;let k=0;const s=setInterval(()=>{k++;e.textContent=k;if(k>=n)clearInterval(s)},1500/n)})}
+// particles reacting to cursor
+const cv=$('#bg'),x=cv.getContext('2d');let P=[],mx=-999,my=-999;function rs(){cv.width=innerWidth;cv.height=innerHeight;P=Array.from({length:Math.min(110,innerWidth/12)},()=>({x:Math.random()*cv.width,y:Math.random()*cv.height,vx:(Math.random()-.5)*.4,vy:(Math.random()-.5)*.4}))}rs();addEventListener('resize',rs);
+addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY});
+(function f(){x.clearRect(0,0,cv.width,cv.height);P.forEach((p,k)=>{const dx0=p.x-mx,dy0=p.y-my,d0=dx0*dx0+dy0*dy0;if(d0<22000){const m=Math.sqrt(d0)||1;p.vx+=dx0/m*.06;p.vy+=dy0/m*.06}p.vx*=.985;p.vy*=.985;if(Math.abs(p.vx)<.12)p.vx+=(Math.random()-.5)*.02;p.x=(p.x+p.vx+cv.width)%cv.width;p.y=(p.y+p.vy+cv.height)%cv.height;x.fillStyle='rgba(150,170,255,.75)';x.fillRect(p.x,p.y,2,2);for(let q=k+1;q<P.length;q++){const dx=p.x-P[q].x,dy=p.y-P[q].y,dd=dx*dx+dy*dy;if(dd<14000){x.strokeStyle=`rgba(108,140,255,${.2*(1-dd/14000)})`;x.beginPath();x.moveTo(p.x,p.y);x.lineTo(P[q].x,P[q].y);x.stroke()}}});requestAnimationFrame(f)})();
+// lightbox
+const lb=$('#lb');$$('[data-zoom]').forEach(c=>c.addEventListener('click',()=>{lb.querySelector('img').src=c.dataset.zoom;lb.classList.add('on')}));lb.onclick=()=>lb.classList.remove('on');
+(function(){const D=[["ibm-01","Introduction to Software Engineering","Sep 22, 2026","EKGQQUQGIIUP"],["ibm-02","Getting Started with Git and GitHub","Sep 24, 2026","YZWZWECERRFK"],["ibm-03","Introduction to Cloud Computing","Sep 30, 2026","3UILTRI5K804"],["ibm-04","Introduction to HTML, CSS, &amp; JavaScript","Oct 1, 2026","MTZER3EK2LKE"],["ibm-05","Developing Front-End Apps with React","Oct 5, 2026","PI0FH6L5M43Z"],["ibm-06","Developing Back-End Apps with Node.js and Express","Oct 8, 2026","UEIYAKFPODFX"],["ibm-07","Django Application Development with SQL and Databases","Nov 25, 2026","07F8KRRVHMFC"],["ibm-08","Introduction to Containers w/ Docker, Kubernetes &amp; OpenShift","Nov 26, 2026","3Y19YTHLTABN"],["ibm-09","Application Development using Microservices and Serverless","Nov 28, 2026","CD9G7NL1WU62"],["ibm-10","Full Stack Software Developer Assessment","Dec 2, 2026","BRP53JQNB752"],["ibm-11","Software Developer Career Guide and Interview Preparation","Dec 2, 2026","GODU4IS9NNPE"],["ibm-12","Generative AI: Elevate your Software Development Career","Dec 2, 2026","3VP1GPQ7221V"],["ibm-13","Full Stack Application Development Capstone Project","Dec 3, 2026","0YOBZMNWB3DH"]],sc=$$('.sc'),N=D.length;let cur=0;const dots=$('#sdots');D.forEach(()=>dots.appendChild(document.createElement('i')));
+function show(n){cur=(n+N)%N;sc.forEach((el,i)=>{const d=(i-cur+N)%N;el.style.zIndex=N-d;const v=d<4;el.style.opacity=v?1:0;el.style.transform=`translate(${d*3}%,${-d*4}%) scale(${1-d*.05}) rotate(${d*1.4}deg)`;el.style.filter=d?'brightness('+(1-d*.18)+')':'none';el.style.pointerEvents=d?'none':'auto'});
+const x=D[cur];$('#sn').textContent=String(cur+1).padStart(2,'0');$('#st').innerHTML=x[1];$('#sd').textContent='Completed '+x[2];$('#sv').href='https://coursera.org/verify/'+x[3];[...dots.children].forEach((e,i)=>e.classList.toggle('on',i==cur))}
+$('#sp').onclick=()=>show(cur-1);$('#sx').onclick=()=>show(cur+1);
+$('.stage').addEventListener('click',()=>{lb.querySelector('img').src=''+D[cur][0]+'.jpg';lb.classList.add('on')});
+let t=setInterval(()=>show(cur+1),6000);$('.stk').addEventListener('mouseenter',()=>clearInterval(t));show(0)})();
+
+// video hover
+$$('.card').forEach(c=>{const v=c.querySelector('video');if(!v)return;c.addEventListener('mouseenter',()=>v.play().catch(()=>{}));c.addEventListener('mouseleave',()=>{v.pause();v.currentTime=0})});
+// cursor
+const fine=matchMedia('(hover:hover) and (pointer:fine)').matches&&!RM;
+if(fine){document.body.classList.add('cur');const c1=$('#cd1'),c2=$('#cd2');let ax=0,ay=0,bx=0,by=0,px=0,py=0;addEventListener('mousemove',e=>{ax=e.clientX;ay=e.clientY;c1.style.left=ax+'px';c1.style.top=ay+'px'});(function lp(){bx+=(ax-bx)*.16;by+=(ay-by)*.16;c2.style.left=bx+'px';c2.style.top=by+'px';requestAnimationFrame(lp)})();
+ $$('[data-cur]').forEach(e=>{e.addEventListener('mouseenter',()=>{c2.classList.add('big');c2.textContent=e.dataset.cur});e.addEventListener('mouseleave',()=>{c2.classList.remove('big');c2.textContent=''})});
+ $$('.mag,.btn,.skills i').forEach(e=>{e.addEventListener('mouseenter',()=>c2.classList.add('mid'));e.addEventListener('mouseleave',()=>{c2.classList.remove('mid');e.style.transform=''});e.addEventListener('mousemove',ev=>{const r=e.getBoundingClientRect();e.style.transform=`translate(${(ev.clientX-r.left-r.width/2)*.28}px,${(ev.clientY-r.top-r.height/2)*.4}px)`})});
+ $$('.tilt').forEach(c=>{c.addEventListener('mousemove',e=>{const r=c.getBoundingClientRect(),a=(e.clientX-r.left)/r.width-.5,b=(e.clientY-r.top)/r.height-.5;c.style.transform=`perspective(900px) rotateY(${a*14}deg) rotateX(${-b*14}deg) scale(1.03)`});c.addEventListener('mouseleave',()=>{c.style.transform=''})})}
+if(!matchMedia('(hover:hover) and (pointer:fine)').matches||innerWidth<=800)$('#wsub').textContent='Tap a project to open the live site.';
+// intro + scroll
+function intro(){counters();$$('h1 .ch').forEach(c=>c.style.transform='none')}
+function run(){
+ if(!G||RM){$('#pre').remove();intro();$$('.wd>i').forEach(e=>e.style.transform='none');return}
+ gsap.registerPlugin(ScrollTrigger);
+ const lenis=new Lenis({lerp:.09});lenis.on('scroll',ScrollTrigger.update);gsap.ticker.add(t=>lenis.raf(t*1000));gsap.ticker.lagSmoothing(0);
+ $$('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();lenis.scrollTo(a.getAttribute('href'))}));
+ gsap.to('#bar',{scaleX:1,ease:'none',scrollTrigger:{scrollTrigger:0,start:0,end:'max',scrub:.2}});
+ const tl=gsap.timeline();const o={n:0};
+ tl.to(o,{n:100,duration:1.6,ease:'power2.inOut',onUpdate:()=>{$('#pn').textContent=Math.round(o.n);$('#pl').style.width=o.n+'%'}})
+   .to('#pre',{yPercent:-100,duration:.9,ease:'power4.inOut'})
+   .from('.tag',{y:30,opacity:0,duration:.6},'-=.3')
+   .to('h1 .ch',{y:0,duration:1,stagger:.05,ease:'power4.out'},'-=.5')
+   .from('.role,.btns',{y:30,opacity:0,duration:.7,stagger:.12},'-=.6').from('.stats div',{y:30,opacity:0,stagger:.1,duration:.6},'-=.4').add(counters,'-=.5').add(()=>$('#pre').remove());
+ gsap.to('#s1',{xPercent:-33.3,ease:'none',scrollTrigger:{trigger:'.strip',start:'top bottom',end:'bottom top',scrub:.6}});
+ $$('[data-words]').forEach(h=>gsap.to(h.querySelectorAll('.wd>i'),{y:0,duration:.9,stagger:.09,ease:'power4.out',scrollTrigger:{trigger:h,start:'top 85%'}}));
+ gsap.from('.sub',{y:30,opacity:0,duration:.8,scrollTrigger:{trigger:'.sub',start:'top 90%'}});
+ gsap.utils.toArray('.feat .cc,.fs').forEach((el,k)=>gsap.from(el,{y:80,opacity:0,rotateX:18,duration:1,delay:(k%3)*.1,ease:'power3.out',scrollTrigger:{trigger:el,start:'top 92%'}}));
+ gsap.from('.skills i',{y:30,opacity:0,stagger:.06,duration:.6,scrollTrigger:{trigger:'.skills',start:'top 88%'}});
+ gsap.from('.mail',{y:60,opacity:0,duration:1,scrollTrigger:{trigger:'.mail',start:'top 92%'}});
+ gsap.to('.orb.a',{y:200,scrollTrigger:{trigger:'#certs',scrub:1}});gsap.to('.orb.b',{y:-160,scrollTrigger:{trigger:'#certs',scrub:1}});
+ ScrollTrigger.matchMedia({'(min-width:801px)':()=>{const tr=$('#track');const dist=()=>tr.scrollWidth-innerWidth+innerWidth*.06;
+  gsap.to(tr,{x:()=>-dist(),ease:'none',scrollTrigger:{trigger:'#pin',start:'top top',end:()=>'+='+dist(),pin:true,scrub:.6,invalidateOnRefresh:true,onUpdate:s=>$('#pg').style.transform='scaleX('+s.progress+')'}})}});
+ window.__lenis=lenis;
+}
+addEventListener('load',()=>{run()});
+</script></body></html>
