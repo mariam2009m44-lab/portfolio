@@ -49,7 +49,15 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .nav a:hover::after{right:0}
 .nav .avail{display:inline-flex;align-items:center;gap:8px;color:var(--ink);border:1px solid var(--line);padding:8px 14px;border-radius:999px;font-size:13px}
 .nav .avail i{width:6px;height:6px;border-radius:50%;background:#1F8A4C;box-shadow:0 0 0 3px rgba(31,138,76,.14)}
-@media(max-width:760px){.nav a:not(.avail){display:none}.head .wrap{height:64px}}
+.menu-btn{display:none;align-items:center;gap:8px;font-size:14px;border:1px solid var(--line);border-radius:999px;padding:8px 15px}
+.mnav{display:none}
+@media(max-width:760px){.nav a:not(.avail){display:none}.nav .avail{display:none}.menu-btn{display:inline-flex}.head .wrap{height:64px}}
+@media(max-width:760px){
+  .mnav{display:block;position:fixed;left:0;right:0;top:64px;background:var(--paper);border-bottom:1px solid var(--line);padding:6px var(--pad) 14px;z-index:55;opacity:0;transform:translateY(-6px);pointer-events:none;transition:opacity .22s ease,transform .22s ease}
+  .mnav.on{opacity:1;transform:none;pointer-events:auto}
+  .mnav a{display:flex;justify-content:space-between;padding:13px 0;border-bottom:1px solid var(--line-2);font-size:16px}
+  .mnav a:last-child{border-bottom:0;color:var(--accent);font-size:15px}
+}
 
 /* ---------- type helpers ---------- */
 .eyebrow{display:flex;align-items:center;gap:14px;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);font-weight:500}
@@ -58,6 +66,8 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 h2{font-family:var(--serif);font-weight:400;font-size:clamp(38px,6vw,76px);line-height:1.02;letter-spacing:-.015em}
 h2 em{font-style:italic}
 .lede{color:var(--muted);max-width:60ch;font-size:clamp(16px,1.5vw,19px);line-height:1.62}
+section[id]{scroll-margin-top:88px}
+html{scroll-padding-top:88px}
 .section{padding:clamp(72px,9vw,130px) 0}
 .section + .section,.section.work{border-top:1px solid var(--line-2)}
 .section-head{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(20px,5vw,80px);align-items:end;margin-bottom:clamp(36px,5vw,64px)}
@@ -211,7 +221,16 @@ h2 em{font-style:italic}
       <a href="#contact">Contact</a>
       <a class="avail" href="#contact"><i aria-hidden="true"></i>Open to work</a>
     </nav>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mnav">Menu</button>
   </div>
+  <nav class="mnav" id="mnav" aria-label="Sections">
+    <a href="#work">Work</a>
+    <a href="#services">Services</a>
+    <a href="#about">About</a>
+    <a href="#certificates">Certificates</a>
+    <a href="#contact">Contact</a>
+    <a href="#contact">Open to work</a>
+  </nav>
 </header>
 
 <main>
@@ -474,6 +493,15 @@ h2 em{font-style:italic}
   var head=document.getElementById('head');
   var onScroll=function(){head.classList.toggle('scrolled',window.scrollY>6)};
   onScroll();window.addEventListener('scroll',onScroll,{passive:true});
+
+  // mobile menu
+  var mBtn=document.getElementById('menuBtn'),mNav=document.getElementById('mnav');
+  if(mBtn&&mNav){
+    var setMenu=function(open){mNav.classList.toggle('on',open);mBtn.setAttribute('aria-expanded',open?'true':'false')};
+    mBtn.addEventListener('click',function(){setMenu(!mNav.classList.contains('on'))});
+    mNav.addEventListener('click',function(e){if(e.target.closest('a'))setMenu(false)});
+    document.addEventListener('keydown',function(e){if(e.key==='Escape')setMenu(false)});
+  }
 
   // reveal
   var items=document.querySelectorAll('[data-reveal]');
