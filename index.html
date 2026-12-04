@@ -86,18 +86,13 @@ h1{font-size:clamp(44px,7.4vw,84px);line-height:.95;letter-spacing:-.045em;font-
 
 /* showcase */
 .showcase{position:relative;margin-top:clamp(34px,5vw,58px)}
-.shot-wrap{position:relative}
-.device{position:absolute;right:clamp(10px,2.4vw,26px);bottom:clamp(10px,2.2vw,22px);width:clamp(102px,13vw,156px);aspect-ratio:390/844;border-radius:clamp(16px,2vw,24px);background:#0B0B0C;border:clamp(3px,.34vw,5px) solid #14141A;box-shadow:0 34px 70px -24px rgba(0,0,0,.75),0 0 0 1px rgba(255,255,255,.14);overflow:hidden;z-index:2;pointer-events:none}
-.device::before{content:"";position:absolute;top:5px;left:50%;transform:translateX(-50%);width:36%;height:4px;border-radius:99px;background:#000;opacity:.9;z-index:3}
+.phones{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(30px,6vw,80px);justify-items:center;align-items:end;padding:clamp(30px,4.5vw,56px) clamp(18px,4vw,40px);background:linear-gradient(180deg,#F2F2EF,#F8F8F6);border:1px solid var(--line);border-radius:22px}
+.phone-card{display:flex;flex-direction:column;align-items:center;gap:20px;margin:0}
+.device{position:relative;width:clamp(178px,21vw,228px);aspect-ratio:390/844;border-radius:34px;border:9px solid #14141A;background:#0B0B0C;box-shadow:0 44px 80px -44px rgba(11,11,12,.7),0 2px 6px rgba(11,11,12,.12);overflow:hidden}
+.device::before{content:"";position:absolute;top:7px;left:50%;transform:translateX(-50%);width:34%;height:6px;border-radius:99px;background:#000;opacity:.9;z-index:3}
 .device img{width:100%;height:100%;object-fit:cover;object-position:top center}
-.plate{display:block;position:relative;border-radius:var(--r);overflow:hidden;border:1px solid var(--line2);background:#0B0B0C;box-shadow:0 1px 2px rgba(11,11,12,.06),0 26px 60px -34px rgba(11,11,12,.6)}
-.media{aspect-ratio:16/9;background:#0B0B0C;overflow:hidden}
-.media img,.media video{width:100%;height:100%;object-fit:cover;object-position:top center;transition:transform 1s cubic-bezier(.2,.7,.2,1),filter .4s}
-a.plate:hover .media img,a.plate:hover .media video{transform:scale(1.015)}
-.capbar{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-top:12px;font-size:13.5px;color:var(--muted)}
-.capbar b{color:var(--ink);font-weight:600}
-.live{display:inline-flex;align-items:center;gap:6px;font-size:11.5px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
-.live i{width:5px;height:5px;border-radius:50%;background:var(--live)}
+.phone-card figcaption{font-size:13px;color:var(--muted);text-align:center;line-height:1.5}
+.phone-card figcaption b{display:block;color:var(--ink);font-weight:600;font-size:14px;margin-bottom:2px}
 
 /* sections */
 .section{padding:clamp(60px,8vw,110px) 0;border-top:1px solid var(--line)}
@@ -256,6 +251,8 @@ footer a:hover{color:var(--ink)}
 }
 @media(max-width:720px){
   body{font-size:16px}
+  .phones{grid-template-columns:1fr;gap:34px;padding:32px 18px 36px}
+  .device{width:min(200px,64vw)}
   .svc{grid-template-columns:1fr}
   .grid2{grid-template-columns:1fr}
   .two{grid-template-columns:1fr;gap:30px}
@@ -266,9 +263,7 @@ footer a:hover{color:var(--ink)}
   .lb figcaption{flex-direction:column;gap:8px}
 }
 @media(max-width:600px){
-  .device{width:84px;right:8px;bottom:8px;border-radius:14px}
-  .device::before{height:3px;top:3px}
-}
+  }
 @media(max-width:560px){
   .meta{flex-direction:column;gap:3px}
   .meta span+span::before{display:none}
@@ -340,14 +335,11 @@ footer a:hover{color:var(--ink)}
     </div>
 
     <div class="showcase">
-      <div class="shot-wrap">
-        <a class="plate" href="https://codequest-mu-six.vercel.app" target="_blank" rel="noopener" aria-label="CodeQuest, opens the live site">
-          <div class="media"><img src="codequest-poster.jpg" alt="CodeQuest home page: an Arabic programming academy for children, with the Cody robot" width="1280" height="720" fetchpriority="high"></div>
-        </a>
-        <div class="device" aria-hidden="true"><img src="codequest-mobile.jpg" alt="" width="390" height="844" loading="eager"></div>
-      </div>
+      <a class="plate" href="https://codequest-mu-six.vercel.app" target="_blank" rel="noopener" aria-label="CodeQuest, opens the live site">
+        <div class="media"><img src="codequest-poster.jpg" alt="CodeQuest home page: an Arabic programming academy for children, with the Cody robot" width="1280" height="720" fetchpriority="high"></div>
+      </a>
       <p class="capbar">
-        <span><b>CodeQuest</b> · the academy I built, on desktop and on a phone</span>
+        <span><b>CodeQuest</b> · the academy I built, end to end</span>
         <span class="live"><i aria-hidden="true"></i>Live</span>
       </p>
     </div>
@@ -424,10 +416,30 @@ footer a:hover{color:var(--ink)}
   </div>
 </section>
 
+<section class="section" id="phones">
+  <div class="wrap">
+    <div class="sec-head" data-reveal>
+      <p class="kicker"><b>02</b> On a phone</p>
+      <h2 translate="no">The same work, <em>in your hand.</em></h2>
+      <p class="dek">Both products are built mobile-first, in Arabic with a right-to-left layout. These are the real home screens, not mock-ups of one.</p>
+    </div>
+    <div class="phones" data-reveal>
+      <figure class="phone-card">
+        <div class="device"><img src="codequest-mobile.jpg" alt="CodeQuest home screen on a phone: the Arabic academy with Cody the robot" width="390" height="844" loading="lazy"></div>
+        <figcaption><b>CodeQuest</b>Academy home, Arabic and RTL</figcaption>
+      </figure>
+      <figure class="phone-card">
+        <div class="device"><img src="pricescope-mobile.jpg" alt="PriceScope home screen on a phone: Arabic price comparison across Egyptian stores" width="390" height="844" loading="lazy"></div>
+        <figcaption><b>PriceScope</b>Comparison home, Arabic and RTL</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
 <section class="section" id="services">
   <div class="wrap">
     <div class="sec-head" data-reveal>
-      <p class="kicker"><b>02</b> Services</p>
+      <p class="kicker"><b>03</b> Services</p>
       <h2 translate="no">What I can <em>build for you.</em></h2>
       <p class="dek">Small fixed-scope builds and longer projects, in Arabic or English. You get the code, the live site and a short handover.</p>
     </div>
@@ -444,7 +456,7 @@ footer a:hover{color:var(--ink)}
 <section class="section" id="about">
   <div class="wrap">
     <div class="sec-head" data-reveal>
-      <p class="kicker"><b>03</b> About</p>
+      <p class="kicker"><b>04</b> About</p>
       <h2 translate="no">Learning by <em>shipping.</em></h2>
     </div>
     <div class="about">
@@ -469,7 +481,7 @@ footer a:hover{color:var(--ink)}
 <section class="section" id="stack">
   <div class="wrap">
     <div class="sec-head" data-reveal>
-      <p class="kicker"><b>04</b> Stack</p>
+      <p class="kicker"><b>05</b> Stack</p>
       <h2 translate="no">What I work <em>with.</em></h2>
       <p class="dek">Everything here appears in a project or a completed course on this page. No badges for things I have only read about.</p>
     </div>
@@ -485,7 +497,7 @@ footer a:hover{color:var(--ink)}
 <section class="section" id="certificates">
   <div class="wrap">
     <div class="sec-head" data-reveal>
-      <p class="kicker"><b>05</b> Certificates</p>
+      <p class="kicker"><b>06</b> Certificates</p>
       <h2 translate="no">Every course, <em>verifiable.</em></h2>
       <p class="dek">Thirteen IBM courses, four Cisco Networking Academy certificates, and a short list of others. Every Coursera course has a link you can check.</p>
     </div>
@@ -554,7 +566,7 @@ footer a:hover{color:var(--ink)}
 
 <section class="contact" id="contact">
   <div class="wrap">
-    <p class="kicker" style="justify-content:center"><b>06</b> Contact</p>
+    <p class="kicker" style="justify-content:center"><b>07</b> Contact</p>
     <h2 translate="no">Let's build <em>something.</em></h2>
     <p class="dek">I'm open to freelance projects, in Arabic or English. Tell me what you're making and I'll get back to you.</p>
 <div class="socials" data-reveal>
