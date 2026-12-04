@@ -1,8 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" translate="no">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="google" content="notranslate">
 <title>Mariam Fouad — Front-End &amp; Full-Stack Developer</title>
 <meta name="description" content="Mariam Fouad is a full-stack developer in Egypt. She builds complete web apps, Arabic-first interfaces and admin dashboards. Open to freelance work.">
 <meta name="theme-color" content="#FAFAF9">
@@ -116,7 +117,7 @@ h1{font-size:clamp(44px,7.4vw,84px);line-height:.95;letter-spacing:-.045em;font-
 .more:hover span{transform:translateX(3px)}
 .grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,3.4vw,40px)}
 .p-card{display:flex;flex-direction:column}
-.p-card .media{border-radius:14px;border:1px solid var(--line2);aspect-ratio:16/10}
+.p-card .media{border-radius:14px;border:1px solid var(--line2)}
 .p-card h3{font-size:20px;letter-spacing:-.025em;font-weight:600;margin-top:18px;line-height:1.2}
 .p-card .pmeta{margin-bottom:0;margin-top:8px}
 
@@ -273,6 +274,11 @@ footer a:hover{color:var(--ink)}
   .course .cv{padding:4px 8px;font-size:12px}
   .capbar{font-size:12.5px}
 }
+
+/* image sizing: never stretch, keep the real aspect ratio */
+.media{background:#0B0B0C;overflow:hidden}
+.media img{display:block;width:100%;height:auto}
+.media video{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;object-position:top center}
 </style>
 </head>
 <body id="top">
