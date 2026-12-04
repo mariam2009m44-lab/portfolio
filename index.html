@@ -905,7 +905,11 @@ footer a:hover{color:var(--ink)}
           var label=a.querySelector('span');
           var text=label?label.textContent.trim():'link';
           var href=a.getAttribute('href')||'';
-          addLink(text+'  '+(href.indexOf('mailto:')===0?href.slice(7):href),href);
+          var shown=text;
+          if(href.indexOf('mailto:')===0){shown=text+'  '+href.slice(7)}
+          else if(href.indexOf('https://wa.me/')===0){shown=text+'  open the chat'}
+          else if(href.indexOf('https://github.com/')===0){shown=text+'  '+href.replace('https://','').replace(/\/$/,'')}
+          addLink(shown,href);
         });
       },
       clear:function(){out.innerHTML=''}
