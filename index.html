@@ -344,13 +344,13 @@ footer a:hover{color:var(--ink)}
 .play-grid{display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:clamp(28px,5vw,60px);align-items:start}
 .play-grid .sec-head{max-width:none;margin-bottom:0}
 @media(max-width:820px){.play-grid{grid-template-columns:1fr;gap:24px}}
-.game{max-width:100%;background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);padding:clamp(18px,2.4vw,26px);box-shadow:var(--shadow-md)}
+.game{max-width:560px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);padding:clamp(18px,2.4vw,26px);box-shadow:var(--shadow-md)}
 .game-top{display:flex;align-items:center;gap:clamp(14px,3vw,26px);flex-wrap:wrap;margin-bottom:clamp(14px,2.4vw,20px)}
 .game-stat{display:flex;flex-direction:column;gap:2px;min-width:58px}
 .game-stat span{font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
 .game-stat b{font-family:var(--mono);font-size:20px;font-weight:600;letter-spacing:-.02em;font-variant-numeric:tabular-nums;color:var(--ink)}
 .game-top .btn{margin-left:auto}
-.game-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;width:100%;max-width:430px}
+.game-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;width:100%}
 .cell{position:relative;aspect-ratio:1/1;border:1px solid var(--line);border-radius:var(--r-md);background:#FCFCFB;transition:background .16s,border-color .16s,transform .12s}
 .cell:hover{background:#fff;border-color:var(--line2)}
 .cell:active{transform:scale(.98)}
@@ -872,6 +872,7 @@ footer a:hover{color:var(--ink)}
         if(!running||i!==bug)return;
         score++;scoreEl.textContent=score;
         c.classList.add('hit');
+        setTimeout(function(){c.classList.remove('hit')},420);
         clearTimeout(spawn);place();
       });
     });
